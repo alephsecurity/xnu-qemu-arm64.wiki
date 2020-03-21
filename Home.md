@@ -1,6 +1,6 @@
 # Welcome to the xnu-qemu-arm64 wiki!
 
-_The project is under active development, if you want to contribute please DM @alephsecurity or @jonathanafek._
+_The project is under active development, if you want to contribute please DM [@alephsecurity](https://twitter.com/alephsecurity) or [@JonathanAfek](https://twitter.com/JonathanAfek)._
 
 - To run iOS 12.1 on QEMU follow the [README](https://github.com/alephsecurity/xnu-qemu-arm64/blob/master/README.md) in this repo.
 
